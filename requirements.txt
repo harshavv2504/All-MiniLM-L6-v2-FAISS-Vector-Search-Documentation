@@ -1,0 +1,8 @@
+# Minimal requirements for all-MiniLM-L6-v2 FAISS Bundle
+# Only the essential packages needed for this specific bundle
+
+sentence-transformers
+faiss-cpu
+numpy
+
+# PyTorch (automatically installed with sentence-transformers)

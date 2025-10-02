@@ -1,0 +1,41 @@
+# All-MiniLM-L6-v2 FAISS Bundle - Git Ignore
+
+# Generated models and indexes
+*/models/*.faiss
+*/models/*.npy
+*/models/*.pkl
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Model downloads (sentence-transformers cache)
+.cache/
+models/--*
+
+# Jupyter notebooks
+.ipynb_checkpoints/
